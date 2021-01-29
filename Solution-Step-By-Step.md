@@ -1,1 +1,23 @@
-sdfe
+1. Room scan:
+   A. 
+   Scan the room next to the D435 realSence 3D camera to study the
+   Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
+   The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
+   This wall can be uniquely characterized so that it can be identified in the future at the time of the issue
+   User information
+   It should be noted that the system will need to set the number of waypoints it will want to use
+   In them to identify the structure of the room in the future that is to say the more they will be scanned the score so
+   The room will be more unique and easy to identify in the future.
+   Using existing algorithms in realSence that allow learning about the structure being filmed while
+   Use of landmark markers and landmarks.
+   B. 
+   Scanning the pipes: will be done so that we can get the necessary information about the width, width, and depth
+   The tube from the camera
+   The pipes will be identified:
+   Using detection by Canny Algorithm taught in an image processing course so we can
+   Identify the ends of the tubes and basically, we can pull the necessary object out of the image.
+   Important note :
+   The system will need to divide between the characteristics of the room
+   - The features of the room such as landmarks and parts that will help identify the room
+   The pipes are the same objects that we are supposed to use in the future and are not smooth
+   From the identification of the room but the real information that we need to make accessible to the user
