@@ -1,15 +1,15 @@
 ### 1. Room scan:
-   A. 
-   Scan the room next to the D435 realSence 3D camera to study the
-   Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
-   The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
-   This wall can be uniquely characterized so that it can be identified in the future at the time of the issue
-   User information
-   It should be noted that the system will need to set the number of waypoints it will want to use
-   In them to identify the structure of the room in the future that is to say the more they will be scanned the score so
-   The room will be more unique and easy to identify in the future.
-   Using existing algorithms in realSence that allow learning about the structure being filmed while
-   Use of landmark markers and landmarks.
+     A. 
+     Scan the room next to the D435 realSence 3D camera to study the
+     Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
+     The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
+     This wall can be uniquely characterized so that it can be identified in the future at the time of the issue
+     User information
+     It should be noted that the system will need to set the number of waypoints it will want to use
+     In them to identify the structure of the room in the future that is to say the more they will be scanned the score so
+     The room will be more unique and easy to identify in the future.
+     Using existing algorithms in realSence that allow learning about the structure being filmed while
+     Use of landmark markers and landmarks.
 
    B.
    Scanning the pipes: will be done so that we can get the necessary information about the width, width, and depth
