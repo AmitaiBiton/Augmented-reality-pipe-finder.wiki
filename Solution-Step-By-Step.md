@@ -27,5 +27,6 @@
    Use of all parts of the information separately.
 ### 3.
    Information analysis from Phase 1, Section B:
+
    ● Calculate the length, width, and depth of the pipe for each point and point in the pipe
 
