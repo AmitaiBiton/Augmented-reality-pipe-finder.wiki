@@ -10,6 +10,7 @@
    The room will be more unique and easy to identify in the future.
    Using existing algorithms in realSence that allow learning about the structure being filmed while
    Use of landmark markers and landmarks.
+
    B. 
    Scanning the pipes: will be done so that we can get the necessary information about the width, width, and depth
    The tube from the camera
