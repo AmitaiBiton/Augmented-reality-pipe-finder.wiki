@@ -34,14 +34,14 @@
      And the like.
 
 ### 4. Scan the room when the room is already built and completed:
-● Gather relevant information for identifying the desired wall.
-Use landmark to uniquely identify the wall.
-● Comparison between the walls and attachment to the correct scanned wall in the system (a kind of search within the system
-To find the desired wall)
+    ● Gather relevant information for identifying the desired wall.
+    Use landmark to uniquely identify the wall.
+    ● Comparison between the walls and attachment to the correct scanned wall in the system (a kind of search within the system
+    To find the desired wall)
 ### 5.Issuing the existing information in the system from stage 1 on the scan from stage 4:
-● Issuing the information using a picture of the new wall with the markings and pipes from step 1
-● Issue charts and distances on the existing image.
+    ● Issuing the information using a picture of the new wall with the markings and pipes from step 1
+    ● Issue charts and distances on the existing image.
 ### 6. Platform for the user:
-At this stage it has not yet been decided whether the final product will work with a laptop and the camera in question or
-We will launch a kind of pocket computer with a small screen as part of the product so that we can calculate and view everything in real time
-It is still in discussions with professional facilitator Elad Debbie
+    At this stage it has not yet been decided whether the final product will work with a laptop and the camera in question or
+    We will launch a kind of pocket computer with a small screen as part of the product so that we can calculate and view everything in real time
+    It is still in discussions with professional facilitator Elad Debbie
