@@ -28,5 +28,8 @@
 ### 3.
    Information analysis from Phase 1, Section B:
 
-   ● Calculate the length, width, and depth of the pipe for each point and point in the pipe
-
+   ● Calculate the length, width, and depth of the pipe for each point and point in the pipe     
+     Use the realSence API to calculate the depths and latitudes to discover pipes up
+     A certain width (minimum 5 cm), and then at a later stage of the project
+     We will focus on optimizing the software so that we can identify smaller pipelines such as gas pipelines
+     And the like.
