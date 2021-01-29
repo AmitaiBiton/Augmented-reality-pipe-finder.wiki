@@ -1,5 +1,5 @@
-## ### 1. Room scan:
-   A. 
+### 1. Room scan:
+   **A. **
    Scan the room next to the D435 realSence 3D camera to study the
    Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
    The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
@@ -11,7 +11,7 @@
    Using existing algorithms in realSence that allow learning about the structure being filmed while
    Use of landmark markers and landmarks.
 
-   B. 
+   **B. **
    Scanning the pipes: will be done so that we can get the necessary information about the width, width, and depth
    The tube from the camera
    The pipes will be identified:
