@@ -38,8 +38,7 @@
 Use landmark to uniquely identify the wall.
 ● Comparison between the walls and attachment to the correct scanned wall in the system (a kind of search within the system
 To find the desired wall)
-### 5.
- Issuing the existing information in the system from stage 1 on the scan from stage 4.
+### 5.Issuing the existing information in the system from stage 1 on the scan from stage 4:
 ● Issuing the information using a picture of the new wall with the markings and pipes from step 1
 ● Issue charts and distances on the existing image.
 ### 6. Platform for the user:
