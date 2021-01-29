@@ -7,5 +7,6 @@ The scan will be performed in two different ways:
    2. Scanning the wall after its completion in its final state.
 ● After the first scan, the system will calculate distances at each point and point in the object (length,
 Width and depth)
-● After the second scan of the wall the system can perform an integration between the first and second scan
+
+● After the second scan of the wall, the system can perform an integration between the first and second scan
 Thus presenting the final wall with the various pipes and distances in augmented reality.
