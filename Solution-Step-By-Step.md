@@ -25,8 +25,7 @@
 ### 2. 
    Saving the information from the previous step on separate files in the system so that it can be done
    Use of all parts of the information separately.
-### 3.
-   Information analysis from Phase 1, Section B:
+### 3. Information analysis from Phase 1, Section B:
 
    ● Calculate the length, width, and depth of the pipe for each point and point in the pipe     
      Use the realSence API to calculate the depths and latitudes to discover pipes up
