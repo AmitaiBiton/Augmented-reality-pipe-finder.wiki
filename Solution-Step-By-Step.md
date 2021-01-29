@@ -1,5 +1,5 @@
 ### 1. Room scan:
-    ### ### A.
+     A.
      Scan the room next to the D435 realSence 3D camera to study the
      Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
      The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
