@@ -1,1 +1,1 @@
-![](https://ibb.co/vZnJ1hd)
+<a href="https://ibb.co/vZnJ1hd"><img src="https://i.ibb.co/D5274YM/one.png" alt="one" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>how to send pictures on skype iphone</a><br />
