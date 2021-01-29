@@ -1,4 +1,4 @@
-Description of the solution
+* Description of the solution
 The proposed solution is:
  ● Use a 3D D435 realSense Intel camera to scan the various tubes.
    The scan will be performed in two different ways:
