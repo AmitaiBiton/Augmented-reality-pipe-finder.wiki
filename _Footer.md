@@ -1,2 +1,1 @@
-<a href="https://ibb.co/vZnJ1hd"><img src="https://i.ibb.co/D5274YM/one.png" alt="one" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>how to send pictures on skype iphone</a><br />
-<a href="https://ibb.co/2WJN363"><img src="https://i.ibb.co/7jh4tzt/two.png" alt="two" border="0"></a>
+h
