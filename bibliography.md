@@ -1,4 +1,4 @@
-1.Udemy Course: Python for Computer Vision with OpenCV and Deep Learning
+1. Udemy Course: Python for Computer Vision with OpenCV and Deep Learning
 Site: https://www.udemy.com/course/python-for-computer-vision-withOpenCV-and-deep-learning/
 
 2. OpenCV-Python Tutorials
