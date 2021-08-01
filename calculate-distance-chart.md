@@ -1,2 +1,1 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/fSx2njp/distance.png" alt="distance" border="0"></a>
-get d1 and d2 and d3 to 3D points and after that can calculate the distance between two points in the final results see results folder 
