@@ -1,6 +1,6 @@
 ### 1. Room scan:
      A.
-     Scan the room next to the D435 realSence 3D camera to study the
+     Scan the room next to the D435 real sense 3D camera to study the
      Dimensions of the room and its character, while paying attention to characteristics of the wall such as the ceiling of the room floor
      The room, sockets, lintels, connection point with the wall, power points, and other dimensions, including
      This wall can be uniquely characterized so that it can be identified in the future at the time of the issue
@@ -8,7 +8,7 @@
      It should be noted that the system will need to set the number of waypoints it will want to use
      In them to identify the structure of the room in the future that is to say the more they will be scanned the score so
      The room will be more unique and easy to identify in the future.
-     Using existing algorithms in realSence that allow learning about the structure being filmed while
+     Using existing algorithms in real sense that allow learning about the structure being filmed while
      Use of landmark markers and landmarks.
 
      B.
@@ -29,20 +29,20 @@
 ### 3. Information analysis from Phase 1, Section B:
 
      ● Calculate the length, width, and depth of the pipe for each point and point in the pipe     
-     Use the realSence API to calculate the depths and latitudes to discover pipes up
+     Use the real sense API to calculate the depths and latitudes to discover pipes up
      A certain width (minimum 5 cm), and then at a later stage of the project
      We will focus on optimizing the software so that we can identify smaller pipelines such as gas pipelines
      And the like.
 
 ### 4. Scan the room when the room is already built and completed:
       ● Gather relevant information for identifying the desired wall.
-      Use landmark to uniquely identify the wall.
+      Use landmarks to uniquely identify the wall.
       ● Comparison between the walls and attachment to the correct scanned wall in the system (a kind of search within the system
       To find the desired wall)
 ### 5.Issuing the existing information in the system from stage 1 on the scan from stage 4:
       ● Issuing the information using a picture of the new wall with the markings and pipes from step 1
       ● Issue charts and distances on the existing image.
-### 6. Platform for the user:
-      At this stage it has not yet been decided whether the final product will work with a laptop and the camera in question or
-      We will launch a kind of pocket computer with a small screen as part of the product so that we can calculate and view everything in real time
-      It is still in discussions with professional facilitator Elad Debbie
+### 6. A platform for the user:
+     As an output to the user, two options are created:
+One is pre-marking the drilling area and re-scanning so that when you can support the computer on the use we made we see in a visual option whether it is possible to drill in this area or not
+A second option is to mark points on the final image and calculate distances between objects based on the batch of materials in three dimensions.
